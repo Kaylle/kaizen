@@ -1,0 +1,24 @@
+.groups {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 46px;
+}
+
+.wrapper {
+    width: 160px;
+}
+
+.link {
+    display: block;
+    font-size: var(--mantine-font-size-md);
+    padding: 3px 0;
+    font-weight: 600;
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.afterFooter {
+    padding-top: var(--mantine-spacing-md);
+    padding-bottom: var(--mantine-spacing-md);
+}
