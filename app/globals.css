@@ -35,11 +35,11 @@ body {
 }
 
 ::selection {
-  background-color: var(--mantine-color-body);
-  color: var(--mantine-color-text);
+  background-color: black;
+  color: white;
 }
 
 ::-moz-selection {
-  background-color: var(--mantine-color-body);
-  color: var(--mantine-color-text);
+  background-color: black;
+  color: white;
 }

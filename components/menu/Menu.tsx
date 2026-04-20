@@ -3,6 +3,7 @@
 import {Text, Container, Button, Grid, Image} from '@mantine/core';
 import {IconCircleArrowRight} from "@tabler/icons-react";
 import { ScrollReveal } from '../ui/ScrollReveal';
+import Link from 'next/link';
 
 export function Menu() {
     return (
@@ -46,6 +47,8 @@ export function Menu() {
                             <i>Japanese matcha tea</i> is a vibrant green powdered tea, celebrated for its unique flavor and health benefits. With a <i>rich history in Japanese</i> culture, matcha is a delightful and mindful beverage that offers a gentle energy boost and a sense of tranquility with every sip.
                         </Text>
                         <Button
+                            component={Link}
+                            href={'/cart'}
                             my="xl"
                             variant="outline"
                             color="var(--mantine-color-text)"

@@ -6,12 +6,12 @@ import classes from './Header.module.css';
 
 const links = [
     [
-        { link: '#menu', label: 'Menu' },
+        { link: '/#menu', label: 'Menu' },
         { link: '/cart', label: 'Cart' }
     ],
     [
-        { link: '#about', label: 'About' },
-        { link: '#contact', label: 'Contact' }
+        { link: '/#about', label: 'About' },
+        { link: '/#contact', label: 'Contact' }
     ]
 ];
 
